@@ -2,45 +2,45 @@
 
 **Digital Entrepreneur | AI Enthusiast | Technology Explorer**
 
-I am passionate about technology, artificial intelligence, digital innovation, and building practical digital solutions.
+I have a lifelong curiosity about technology and enjoy exploring new ideas, learning modern tools, and building practical digital solutions.
 
-My journey with technology began in childhood with a Pentium 4 computer and a Panasonic mobile phone. Today, I explore modern AI technologies, experiment with new ideas, and work towards building useful digital products and automated solutions.
+My journey began in childhood with a Pentium 4 computer and a Panasonic mobile phone. Today, I am turning that curiosity into a journey of digital entrepreneurship and technology exploration.
 
 ## My Vision — Digital Tabiz
 
 **Building a Trusted International Digital Ecosystem**
 
-Digital Tabiz is my primary brand and long-term vision. I aim to develop it into a trusted digital ecosystem connecting digital products, technology, services, useful resources, and remote work opportunities.
+Digital Tabiz is my primary brand and long-term business vision. I aim to create a connected digital ecosystem that brings together products, services, technology, knowledge, and opportunities in one reliable environment.
 
-My initial target markets are Bangladesh, India, and Pakistan, with a long-term ambition to reach an international audience.
+My initial target markets are Bangladesh, India, and Pakistan, with a long-term vision to expand internationally.
 
-## Digital Tabiz — Project Showcase
+## Digital Tabiz — Master Project Showcase
 
-Digital Tabiz is the central project I am building and developing. Its vision is to create a reliable digital platform that brings together useful products, intelligent technology, digital services, and opportunities.
+Digital Tabiz is the central project connecting my digital business initiatives and technology development.
 
 ### Digital Tabiz BOT
 
-A Telegram-based digital assistant designed to support users and provide access to the Digital Tabiz ecosystem.
+A Telegram-based digital assistant that provides access to the Digital Tabiz ecosystem and supports user interaction and automated services.
 
-### DT AI
+### DT AI — Personal AI Assistant
 
-My personal AI assistant, developed within Digital Tabiz BOT, with a focus on intelligent assistance and AI-powered capabilities.
+My personal AI assistant, developed within Digital Tabiz BOT, focused on intelligent assistance and AI-powered capabilities.
 
 ### Digital Marketplace
 
-A planned marketplace for digital products and services, focused on reliability, transparency, and customer satisfaction.
+A planned marketplace for digital products and services, emphasizing reliable sourcing, transparency, accessibility, and customer satisfaction.
 
-### AI Chatbots & Automation
+### AI Chatbots & Business Automation
 
-Developing intelligent chatbot experiences and automated workflows to improve customer support and business operations.
+Intelligent chatbot experiences and automated workflows designed to improve customer communication, support, and business operations.
 
-### Digital Resources
+### Digital Resources & Knowledge Platform
 
-A planned knowledge and resource platform offering useful digital tools, information, and learning resources.
+A planned platform for useful digital tools, technology resources, practical knowledge, and learning materials.
 
 ### Remote Worker
 
-A future digital workspace designed to connect people with remote work opportunities and collaboration.
+A future digital workspace designed to connect people with remote work opportunities and digital collaboration.
 
 ## AI Tools & Creative Technologies
 
@@ -48,17 +48,29 @@ ChatGPT · Claude AI · Google Gemini · Muse AI · Cockpit · Google AI Studio 
 
 ## Technical Interests
 
-AI Tools & Prompt Engineering · AI Automation · Telegram Bot Development · Android Software Customization · Bootloader Unlocking · Rooting · Custom ROM · Windows Installation & Software Support
+AI Tools & Prompt Engineering · AI Automation · Telegram Bot Development · Android Software Customization · Bootloader Unlocking · Rooting · Custom ROM Installation · Computer Software Support · Technical Troubleshooting
 
 ## Professional Experience
 
-**Digital Entrepreneurship & Project Development**
+### Digital Entrepreneurship & Project Development
 
-Working on digital product management, AI-powered solutions, content creation, customer communication, and business automation through the Digital Tabiz ecosystem.
+Currently developing the Digital Tabiz ecosystem through digital product management, AI-powered solutions, creative content, customer communication, and business automation.
 
-## Currently Learning & Exploring
+### Computer Hardware & Software Support
 
-Artificial Intelligence · Automation · AI-powered Applications · Software Development · Android Customization · Digital Business Innovation
+Previous hands-on experience in computer servicing, hardware maintenance, computer assembly, Windows installation, software setup, and technical troubleshooting.
+
+### Mobile Software & Hardware Servicing
+
+Previous practical experience in mobile software servicing and hardware-related maintenance.
+
+### Banking Field Operations
+
+Field-based customer communication, local business visits, and customer account-opening support through a banking project.
+
+## Current Focus
+
+Developing Digital Tabiz, exploring practical AI applications, learning software development, and improving my understanding of intelligent automation.
 
 ---
 
